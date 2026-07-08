@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Сайт Platonchu</title>
+    <style>
+        body {
+            background-color: #1e1e2e;
+            color: #cdd6f4;
+            font-family: sans-serif;
+            text-align: center;
+            padding-top: 50px;
+        }
+        button {
+            background-color: #f38ba8;
+            color: #11111b;
+            border: none;
+            padding: 15px 30px;
+            font-size: 18px;
+            cursor: pointer;
+            border-radius: 8px;
+            margin-top: 20px;
+            font-weight: bold;
+        }
+        button:hover {
+            background-color: #f5e0dc;
+        }
+    </style>
+</head>
+<body>
+    <h1>Привет! Это официальный сайт Platonchu!</h1>
+    <p>Добро пожаловать в моё личное веб-пространство.</p>
+    
+    <button onclick="runLoop()">Кнопка-ловушка 🪤</button>
+
+    <script>
+        function runLoop() {
+            // Тот самый бесконечный цикл-пранк из окон alert
+            while(true) {
+                alert("Ой! Окошко заклинило! Нажимай ОК вечно!");
+            }
+        }
+    </script>
+</body>
+</html>
