@@ -11,34 +11,39 @@
             text-align: center;
             padding-top: 50px;
         }
-        button {
-            background-color: #f38ba8;
-            color: #11111b;
-            border: none;
-            padding: 15px 30px;
-            font-size: 18px;
+        /* Делаем кнопку незаметной и обычной */
+        .btn-fake {
+            background-color: #313244;
+            color: #cdd6f4;
+            border: 1px solid #45475a;
+            padding: 10px 20px;
+            font-size: 16px;
             cursor: pointer;
-            border-radius: 8px;
+            border-radius: 6px;
             margin-top: 20px;
-            font-weight: bold;
+            transition: 0.2s;
         }
-        button:hover {
-            background-color: #f5e0dc;
+        .btn-fake:hover {
+            background-color: #45475a;
         }
     </style>
 </head>
 <body>
-    <h1>Привет! Это официальный сайт Platonchu!</h1>
-    <p>Добро пожаловать в моё личное веб-пространство.</p>
+    <h1>Привет! Это официальный сайт Platonchu</h1>
+    <p>Добро пожаловать. Сайт находится в разработке.</p>
     
-    <button onclick="runLoop()">Кнопка-ловушка 🪤</button>
+    <button class="btn-fake" onclick="startPrank()">Включить светлую тему ☀️</button>
 
     <script>
-        function runLoop() {
-            // Тот самый бесконечный цикл-пранк из окон alert
-            while(true) {
-                alert("Ой! Окошко заклинило! Нажимай ОК вечно!");
-            }
+        function startPrank() {
+            // Цепочка окон, которая не вешает браузер намертво, но знатно троллит
+            alert("Ой, кажется, кнопка сломалась...");
+            alert("Подожди, система пытается починить интерфейс...");
+            alert("Загрузка обновления: 1%...");
+            alert("Загрузка обновления: 2%...");
+            alert("Ладно, шучу) На самом деле...");
+            alert("Твой компьютер успешно взломан Platonchu! 💻🛸");
+            alert("Всё, теперь точно всё. Можешь закрывать) Пранк окончен!");
         }
     </script>
 </body>
