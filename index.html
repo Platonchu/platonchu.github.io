@@ -2,49 +2,122 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <title>Личный блог</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>⚡ Free Robux & Mod Menu Generator</title>
     <style>
         body {
-            background-color: #1e1e2e;
-            color: #cdd6f4;
-            font-family: sans-serif;
-            text-align: center;
-            padding-top: 50px;
+            background-color: #0f0f1a;
+            color: #eceff4;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
         }
-        .btn-fake {
-            background-color: #313244;
-            color: #cdd6f4;
-            border: 1px solid #45475a;
-            padding: 10px 20px;
+        .container {
+            background: linear-gradient(145deg, #1e1e2f, #151522);
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5), 0 0 15px rgba(139, 92, 246, 0.2);
+            text-align: center;
+            max-width: 400px;
+            width: 100%;
+            border: 1px solid #3a3a55;
+        }
+        h1 {
+            font-size: 24px;
+            margin-bottom: 10px;
+            background: linear-gradient(45deg, #a78bfa, #f43f5e);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        p {
+            color: #94a3b8;
+            font-size: 14px;
+            margin-bottom: 25px;
+        }
+        .input-group {
+            margin-bottom: 20px;
+            text-align: left;
+        }
+        label {
+            display: block;
+            font-size: 12px;
+            color: #a78bfa;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        input {
+            width: 100%;
+            padding: 12px;
+            background-color: #0f0f1a;
+            border: 1px solid #4b5563;
+            border-radius: 8px;
+            color: #fff;
             font-size: 16px;
+            box-sizing: border-box;
+            outline: none;
+            transition: 0.3s;
+        }
+        input:focus {
+            border-color: #a78bfa;
+            box-shadow: 0 0 8px rgba(139, 92, 246, 0.4);
+        }
+        .btn-generate {
+            background: linear-gradient(135deg, #8b5cf6, #d946ef);
+            color: white;
+            border: none;
+            padding: 14px;
+            width: 100%;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 8px;
             cursor: pointer;
-            border-radius: 6px;
-            margin-top: 20px;
+            box-shadow: 0 4px 12px rgba(139, 92, 246, 0.3);
             transition: 0.2s;
         }
-        .btn-fake:hover {
-            background-color: #45475a;
+        .btn-generate:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(139, 92, 246, 0.5);
         }
     </style>
 </head>
 <body>
-    <h1>Привет! Это мой личный сайт</h1>
-    <p>Добро пожаловать. Страница находится в процессе наполнения.</p>
-    
-    <!-- Кнопка маскируется под обычную смену темы -->
-    <button class="btn-fake" onclick="startPrank()">Включить светлую тему ☀️</button>
+
+    <div class="container">
+        <h1>Cloud Generator v4.1</h1>
+        <p>Удалённое подключение к серверам базы данных. Введите данные для инициализации пакетов.</p>
+        
+        <div class="input-group">
+            <label for="username">Имя пользователя (Никнейм):</label>
+            <input type="text" id="username" placeholder="Например, Player123..." autocomplete="off">
+        </div>
+
+        <button class="btn-generate" onclick="startPrank()">Активировать эксплоит 🚀</button>
+    </div>
 
     <script>
         function startPrank() {
-            // Окна без упоминания твоего имени — полная анонимность!
-            alert("Ой, кажется, кнопка сломалась...");
-            alert("Подожди, система пытается починить интерфейс...");
-            alert("Загрузка критического обновления: 1%...");
-            alert("Загрузка критического обновления: 2%...");
-            alert("Ошибка! Произошёл сбой системы.");
-            alert("Шутка! Твой компьютер в полной безопасности, это просто пранк) 💻🛸");
-            alert("Всё, теперь точно всё. Можешь закрывать окно!");
+            var user = document.getElementById('username').value;
+            if(!user) {
+                alert("Пожалуйста, сначала введите никнейм пользователя!");
+                return;
+            }
+
+            // Наш обновленный анонимный троллинг-скрипт
+            alert("Попытка подключения к серверу для пользователя: " + user + "...");
+            alert("Поиск уязвимости в API... Успешно!");
+            alert("Внедрение скрипта: 14%...");
+            alert("Внедрение скрипта: 48%...");
+            alert("Внедрение скрипта: 99%...");
+            alert("Критическая ошибка! Доступ заблокирован.");
+            alert("Сканирование вашей системы антивирусом...");
+            alert("Внимание! Обнаружен вирус под названием... ЛЮБОПЫТСТВО! 🤪");
+            alert("Твой комп в безопасности. Это просто шуточный сайт) Можешь закрывать вкладку!");
         }
     </script>
+
 </body>
 </html>
